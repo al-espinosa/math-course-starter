@@ -1,7 +1,7 @@
-# My math plan
+# Your math plan
 
 ## Why
-What should this math let me do? Name two or three real uses (a budget, a paper, a model).
+What should this math let you do? Name two or three real uses (a budget, a paper, a model).
 
 ## Scope
 - In:

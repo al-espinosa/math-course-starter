@@ -24,7 +24,7 @@ Every item is free to read or download. "Solutions" says what answer support exi
 - What Every Computer Scientist Should Know About Floating-Point Arithmetic, David Goldberg. https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html Predates half precision formats.
 
 ## 6. Optimization
-- Understanding Deep Learning, Simon Prince (fitting models chapter). https://udlbook.github.io/udlbook/ and releases at https://github.com/udlbook/udlbook/releases Solutions: student answer booklet.
+- Understanding Deep Learning, Simon Prince (fitting models chapter). https://udlbook.github.io/udlbook/ and the repository https://github.com/udlbook/udlbook Solutions: student answer booklet.
 - Convex Optimization, Boyd and Vandenberghe. https://web.stanford.edu/~boyd/cvxbook/ Reading only, solutions not public.
 
 ## 7. Math of AI and large language models
